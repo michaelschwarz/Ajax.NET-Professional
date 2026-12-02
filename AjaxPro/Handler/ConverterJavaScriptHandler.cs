@@ -1,7 +1,7 @@
 /*
  * ConverterJavaScriptHandler.cs
  * 
- * Copyright © 2023 Michael Schwarz (http://www.ajaxpro.info).
+ * Copyright Â© 2026 Michael Schwarz
  * All Rights Reserved.
  * 
  * Permission is hereby granted, free of charge, to any person 
@@ -105,7 +105,7 @@ namespace AjaxPro
 			context.Response.Cache.SetLastModified(lastMod);
 
 			context.Response.Write(@"//--------------------------------------------------------------
-// Copyright (C) 2021 Michael Schwarz (http://www.ajaxpro.info).
+// Copyright (C) 2026 Michael Schwarz.
 // All rights reserved.
 //--------------------------------------------------------------
 // Converter.js

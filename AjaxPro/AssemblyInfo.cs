@@ -1,7 +1,7 @@
 /*
  * AssemblyInfo.cs
  * 
- * Copyright © 2023 Michael Schwarz (http://www.ajaxpro.info).
+ * Copyright © 2026 Michael Schwarz
  * All Rights Reserved.
  * 
  * Permission is hereby granted, free of charge, to any person 
@@ -73,7 +73,7 @@ using System.Reflection;
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("Michael Schwarz")]
 [assembly: AssemblyProduct("Ajax.NET Professional")]
-[assembly: AssemblyCopyright("2024, Michael Schwarz")]
+[assembly: AssemblyCopyright("2026, Michael Schwarz")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 [assembly: System.Security.AllowPartiallyTrustedCallersAttribute()]

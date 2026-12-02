@@ -1,7 +1,7 @@
 /*
  * Constant.cs
  * 
- * Copyright © 2023 Michael Schwarz (http://www.ajaxpro.info).
+ * Copyright © 2026 Michael Schwarz
  * All Rights Reserved.
  * 
  * Permission is hereby granted, free of charge, to any person 
@@ -53,6 +53,6 @@ namespace AjaxPro
         /// <summary>
 		/// The assembly version.
 		/// </summary>
-        public const string AssemblyVersion = "24.10.10.1";
+        public const string AssemblyVersion = "26.12.2.1";
 	}
 }

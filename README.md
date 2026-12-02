@@ -95,11 +95,17 @@ I have created some example web projects that I am using also using for testing.
 - `NET20external` is setting the assembly name to AjaxPro.2.dll, compatibility
 - `TRACE` is no longer used
 
+## Building the NuGet Package
+
+On Windows, install Visual Studio or Visual Studio Build Tools with MSBuild and the framework references required by the projects. The script locates Visual Studio MSBuild and uses `nuget.exe` from the repository root; the executable is ignored by Git. Run `build-package.cmd` to build the solution in Release and create the package in `artifacts`.
+
+The package includes the .NET 3.5 build under `lib\net20` and the .NET 4.8 build under `lib\net48`, matching the published package layout. NuGet does not allow an already-published package version to be replaced. Before publishing a new version, update the version in `AjaxPro\Utilities\Constant.cs` and `AjaxNetProfessional.nuspec` to the same new value, then run the script.
+
 ## Security Settings
 
 In web.config you can configure different security related settings.
 
-One of the most important is to set a [Content-Security-Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy) HTTP response header to ensure to trust only JavaScript and other resources that are coming from your web server or trusted locations. As [AjaxPro](https://www.ajaxpro.info) is generating some JavaScript files on-the-fly you can set the JavaScript nonce in your web.config:
+One of the most important is to set a [Content-Security-Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy) HTTP response header to ensure to trust only JavaScript and other resources that are coming from your web server or trusted locations. As [AjaxPro](https://github.com/michaelschwarz/Ajax.NET-Professional) is generating some JavaScript files on-the-fly you can set the JavaScript nonce in your web.config:
 
 ```XML
 <configuration>
@@ -121,9 +127,9 @@ One of the most important is to set a [Content-Security-Policy](https://develope
 
 ## Serialization settings
 
-[AjaxPro](https://www.ajaxpro.info) allows the deserialization of arbitrary .NET classes as long as they are a subtype of the expected class. This can be dangerous if the expected class is a base class like `System.Object` with a large number of derived classes. The .NET framework contains several "dangerous" classes that can be abused to execute arbitrary code during the deserialization process.   
+[AjaxPro](https://github.com/michaelschwarz/Ajax.NET-Professional) allows the deserialization of arbitrary .NET classes as long as they are a subtype of the expected class. This can be dangerous if the expected class is a base class like `System.Object` with a large number of derived classes. The .NET framework contains several "dangerous" classes that can be abused to execute arbitrary code during the deserialization process.
 
-For security reasons [AjaxPro](https://www.ajaxpro.info) provides the `jsonDeserializationCustomTypes` setting, which allows to restrict the classes that can be deserialized. The setting supports allow- and blocklists, the default behaviour is `deny`.
+For security reasons [AjaxPro](https://github.com/michaelschwarz/Ajax.NET-Professional) provides the `jsonDeserializationCustomTypes` setting, which allows to restrict the classes that can be deserialized. The setting supports allow- and blocklists, the default behaviour is `deny`.
 
 The following example shows an allow list configuration that only allows the deserialization of objects from a specific namespace: 
 

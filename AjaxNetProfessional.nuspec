@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>AjaxNetProfessional</id>
+    <version>26.12.2.1</version>
+    <title>Ajax.NET Professional</title>
+    <authors>Michael Schwarz</authors>
+    <owners>mschwarz</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="expression">MIT</license>
+    <projectUrl>https://github.com/michaelschwarz/Ajax.NET-Professional</projectUrl>
+    <description>Ajax.NET Professional (AjaxPro) is one of the first AJAX frameworks available for Microsoft ASP.NET.</description>
+    <copyright>2026, Michael Schwarz</copyright>
+    <tags>ajax ajaxpro ajaxnet dotnet</tags>
+    <readme>docs\README.md</readme>
+    <repository type="git" url="https://github.com/michaelschwarz/Ajax.NET-Professional" />
+    <dependencies>
+      <group targetFramework=".NETFramework2.0" />
+      <group targetFramework=".NETFramework4.8" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="AjaxPro\bin\Release_net35\AjaxPro.2.dll" target="lib\net20\AjaxPro.2.dll" />
+    <file src="AjaxPro\bin\Release_net48\AjaxPro.2.dll" target="lib\net48\AjaxPro.2.dll" />
+    <file src="README.md" target="docs\README.md" />
+    <file src="LICENSE" />
+  </files>
+</package>

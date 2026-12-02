@@ -1,7 +1,7 @@
 /*
  * TypeJavaScriptHandler.cs
  * 
- * Copyright © 2023 Michael Schwarz (http://www.ajaxpro.info).
+ * Copyright Â© 2026 Michael Schwarz
  * All Rights Reserved.
  * 
  * Permission is hereby granted, free of charge, to any person 
@@ -274,7 +274,7 @@ namespace AjaxPro
 			// save the javascript in current Application context to
 			// speed up the next requests.
 
-			// TODO: was können wir hier machen??
+			// TODO: was kÃ¶nnen wir hier machen??
 			// System.Web.Caching.CacheDependency fileDepend = new System.Web.Caching.CacheDependency(type.Assembly.Location);
 
 			context.Cache.Add(path, new CacheInfo(etag, lastMod), null,
